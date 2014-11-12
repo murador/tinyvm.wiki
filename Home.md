@@ -1,0 +1,1 @@
+Tiny VM is a simple Virtual Machine builded in C++ using LLVM ad Boost library as dependecy. At the moment It works only with in Linux 64 bit. If you want to do a porting you've to compiled by yourself. 
