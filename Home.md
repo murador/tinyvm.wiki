@@ -4,3 +4,6 @@ The bytecode and assembly are defined by llvm toolkit. The parser will be implem
 
 For more information of XL and concept programming see here:
 http://xlr.sourceforge.net/Concept%20Programming%20Presentation.pdf 
+
+Actually, i use the eclipse generated make files, you found the make file and binaries in Debug and Release folder. 
+I'll release a configurable makefile as soon as possible.  
